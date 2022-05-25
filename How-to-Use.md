@@ -1,4 +1,4 @@
-# Manual:
+# Manual
 1. Open a file either with the **Input** button or by dragging and dropping a file anywhere on the GUI
 2. The file is immediately parsed for audio tracks:
    - If the file input does not have any audio tracks, it will prompt the user letting them know, and reset the GUI
@@ -14,7 +14,7 @@
 
 ***
 
-# Auto Encode Last Used Options:
+# Auto Encode Last Used Options
 _This will only become available once you have used the **Manual** processing feature_
 1. Open a file via **Input** or **drag and drop**
 2. Don't select your codec!
@@ -27,7 +27,7 @@ _This will only become available once you have used the **Manual** processing fe
 
 ***
 
-# Job Manager:
+# Job Manager
 1. Open a file via **Input** or **drag and drop**
 2. In this menu you can select an audio codec if your choice
 3. After selecting a codec, click 'Codec Settings', select your settings, press apply
@@ -41,7 +41,7 @@ _More on this [here](https://github.com/jlw4049/FFMPEG-Audio-Encoder/wiki/Job-Ma
 ***
 
 
-# Batch Processing:
+# Batch Processing
 1. Left click **Input** and select **Batch Process**, or select **File > File Batch**, or press hotkeys **CTRL + B**
 2. A batch input window will open
 3. In this window you can **drag and drop** files or input the files with the **Add Files** button
