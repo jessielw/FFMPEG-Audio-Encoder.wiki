@@ -3,6 +3,7 @@
 * [[About]]
 * [[Batch Processing]]
 * [[FDK AAC]]
+* [[How to Build]]
 * [[How to Use]]
 * [[Installation]]
 * [[Job Manager]]
