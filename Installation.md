@@ -22,7 +22,8 @@ Go to the release page and get the [latest release](https://github.com/jlw4049/F
 Extract **FFMPEGAudioEncoder.vX.X.zip** to a directory of your choosing. Once extracted you can double click the FFMPEG Audio Encoder.exe to run the program
 
 The directory tree should look something like this
-```\---FFMPEGAudioEncoder
+```
+\---FFMPEGAudioEncoder
     \---Apps
         +---FFMPEG
         +---MediaInfo
