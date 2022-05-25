@@ -20,3 +20,22 @@ You can modify where you want it to be installed, or simply just press next all 
 Go to the release page and get the [latest release](https://github.com/jlw4049/FFMPEG-Audio-Encoder/releases) and download **FFMPEGAudioEncoder.vX.X.zip** 
 
 Extract **FFMPEGAudioEncoder.vX.X.zip** to a directory of your choosing. Once extracted you can double click the FFMPEG Audio Encoder.exe to run the program
+
+The directory tree should look something like this
+```\---FFMPEGAudioEncoder
+    \---Apps
+        +---FFMPEG
+        +---MediaInfo
+        |   \---Plugin
+        |       +---Custom
+        |       +---Language
+        |       +---Sheet
+        |       \---Tree
+        +---mpv
+        |   +---doc
+        |   +---fonts
+        |   +---installer
+        |   \---mpv
+        \---qaac
+            \---QTfiles64
+```
