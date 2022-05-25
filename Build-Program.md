@@ -1,7 +1,7 @@
 # How to Build
 ### Build with Windows
 
-1.) **List of required files**
+1. **List of required files**
 - Latest version of Python (Python 3.8.8 (or under to maintain windows 7/8 support))
 - Something to build the program, I use Pyinstaller
   - Open CMD Prompt and use run command `pip install PyInstaller` to install Pyinstaller
@@ -11,7 +11,9 @@
   - You need to place `tkdnd2.9.2` folder in **BOTH** `C:\Users\USERNAME\AppData\Local\Programs\Python\Python38-32\tcl` and `C:\Users\USERNAME\AppData\Local\Programs\Python\Python38-32\tcl\tcl8.6` directories
   - For the second file you downloaded you'll want to place the folder `TkinterDnD2` in directory `C:\Users\USERNAME\AppData\Local\Programs\Python\Python38-32\Lib\site-packages`
 
-2.) **With all the required files/programs installed correctly you can use your favorite terminal to build the program**
+2. Install requirements with the command `pip install -r /path/to/requirements.txt`
+
+3. **With all the required files/programs installed correctly you can use your favorite terminal to build the program**
   - Navigate to `FFMPEG Audio Encoder` folder in what ever terminal/console you are using
   - Your directory should look like this
   https://i.imgur.com/UYXCi0E.png
