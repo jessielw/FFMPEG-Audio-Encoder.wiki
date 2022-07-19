@@ -5,11 +5,6 @@
 - Latest version of Python (Python 3.8.8 (or under to maintain windows 7/8 support))
 - Something to build the program, I use Pyinstaller
   - Open CMD Prompt and use run command `pip install PyInstaller` to install Pyinstaller
-- You'll need to manually add TkinterDND for the program to function correctly (Tkinter does not natively support drag and drop)
-  - You'll need two files https://github.com/petasis/tkdnd/releases (tkdnd-X.X.X-windows-x86.zip)
-) and https://sourceforge.net/projects/tkinterdnd/files/latest/download
-  - You need to place `tkdnd2.9.2` folder in **BOTH** `C:\Users\USERNAME\AppData\Local\Programs\Python\Python38-32\tcl` and `C:\Users\USERNAME\AppData\Local\Programs\Python\Python38-32\tcl\tcl8.6` directories
-  - For the second file you downloaded you'll want to place the folder `TkinterDnD2` in directory `C:\Users\USERNAME\AppData\Local\Programs\Python\Python38-32\Lib\site-packages`
 
 2. Install requirements with the command `pip install -r /path/to/requirements.txt`
 
